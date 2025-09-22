@@ -1,0 +1,39 @@
+# 任务2：源域故障诊断系统依赖包列表
+# Python版本要求：>= 3.7
+
+# 基础科学计算库
+numpy>=1.19.0
+pandas>=1.2.0
+scipy>=1.6.0
+
+# 机器学习库
+scikit-learn>=1.0.0
+
+# 深度学习框架
+torch>=1.8.0
+torchvision>=0.9.0
+
+# 信号处理库
+PyWavelets>=1.1.0
+
+# 数据可视化库
+matplotlib>=3.3.0
+seaborn>=0.11.0
+
+# 进度条显示
+tqdm>=4.60.0
+
+# 数据序列化
+pickle-mixin>=1.0.0
+
+# 可选：Jupyter笔记本支持
+# jupyter>=1.0.0
+# ipython>=7.0.0
+
+# 可选：更好的数组打印
+# prettytable>=2.0.0
+
+# 安装命令：
+# pip install -r requirements.txt
+# 或者使用用户安装：
+# pip install --user -r requirements.txt 
